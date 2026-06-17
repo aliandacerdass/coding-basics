@@ -4,7 +4,7 @@ import shutil
 import subprocess
 
 def print_help():
-    print("--- SYNTAX PLAYGROUND / PRACTICE MANAGER ---")
+    print("--- CODING BASICS / PRACTICE MANAGER ---")
     print("Kullanim:")
     print("  python manage.py reset           -> Tum pratik klasorunu temizler ve sablonlari kopyalar.")
     print("  python manage.py list            -> Pratik dosyalarini ve tamamlanma durumlarini listeler.")

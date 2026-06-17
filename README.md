@@ -1,4 +1,4 @@
-# 🏋️‍♂️ Polyglot Syntax Playground (Sözdizimi Pratik Alanı)
+# 🏋️‍♂️ Coding Basics (Temel Kodlama Pratikleri)
 
 Bu depo; **C**, **Python** ve **Java** dillerinin temel programlama sözdizimini (syntax) yan yana kıyaslayarak pratik yapmanız ve istediğiniz zaman tekrar etmeniz amacıyla tasarlanmıştır.
 
