@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Compiled Binaries & System Files
+.DS_Store
+*.out
+*.class
+__pycache__/
+*.pyc
+
