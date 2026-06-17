@@ -10,7 +10,7 @@ Proje, kod yazma pratiğini baştan sona yönetebilmeniz için **interaktif bir 
 
 Depo aşağıdaki gibi yapılandırılmıştır:
 
-*   **`reference/`**: Her dildeki 16 temel konunun eksiksiz çözülmüş ve detaylı Türkçe yorum satırlarıyla açıklanmış kaynak kodları.
+*   **`reference/`**: Dillerdeki konuların eksiksiz çözülmüş ve detaylı Türkçe yorum satırlarıyla açıklanmış kaynak kodları.
 *   **`templates/`**: Boş kod blokları, çözülmesi gereken yönergeler ve `TODO` etiketleri içeren şablonlar.
 *   **`practice/`**: Sizin kod yazacağınız aktif çalışma alanınız. Şablonlar buraya kopyalanır ve kodlarınızı burada yazıp test edersiniz.
 *   **`manage.py`**: Sıfırlama, durum sorgulama ve test çalıştırma komutlarını barındıran interaktif Python yöneticisi.
@@ -55,7 +55,7 @@ python manage.py check Java 12        # Java'daki Classes konusunu çalıştır�
 
 ## 📚 Kapsanan Konular
 
-Her üç dilde de tam uyumlu şekilde işlenen 16 temel konu sırasıyla şunlardır:
+Dillerde işlenen konular sırasıyla şunlardır (Java için ileri düzey OOP konularını içeren ek bir bölüm bulunmaktadır):
 
 | No | Konu Başlığı | C Dosyası | Python Dosyası | Java Sınıfı |
 |:--:|---|---|---|---|
@@ -75,5 +75,7 @@ Her üç dilde de tam uyumlu şekilde işlenen 16 temel konu sırasıyla şunlar
 | **14**| Dosyaya Yazma (File Write) | `14CFileWrite.c` | `14PythonFileWrite.py` | `JavaFileWrite14.java` |
 | **15**| Dosyadan Okuma (File Read) | `15CFileRead.c` | `15PythonFileRead.py` | `JavaFileRead15.java` |
 | **16**| Bağlı Liste (Linked List) | `16CLinkedList.c` | `16PythonLinkedList.py` | `JavaLinkedList16.java` |
+| **17**| İleri Düzey OOP (Abstract, Interface, Casting, Polimorfizm) | - | - | `JavaOOPAdvanced17.java` |
 
 İyi çalışmalar ve keyifli kodlamalar! 🚀
+
